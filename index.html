@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stok Paneli</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- GİRİŞ EKRANI -->
+    <div id="login-page" class="page active">
+        <h2>Stok Yönetimi</h2>
+
+        <div class="card">
+            <input type="text" id="username" placeholder="Kullanıcı Adı">
+            <input type="password" id="password" placeholder="Şifre">
+            <button onclick="login()">Giriş Yap</button>
+        </div>
+
+        <p class="hint">Demo Şifre: 1234</p>
+    </div>
+
+    <!-- STOK ANA SAYFA -->
+    <div id="stock-page" class="page">
+
+        <div class="topbar">
+            <h3>Stok Paneli</h3>
+            <button class="logout-btn" onclick="logout()">Çıkış</button>
+        </div>
+
+        <div class="content">
+            <h2>Stok Listesi</h2>
+            <p>Şu anda kayıtlı stok yok.</p>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
